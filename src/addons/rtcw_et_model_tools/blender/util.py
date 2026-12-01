@@ -349,9 +349,7 @@ def get_active_action_fcurves(blender_object):
     fcurves = None
 
     if blender_object.animation_data and \
-    blender_object.animation_data.action and \
-    blender_object.animation_data.action.fcurves:
-
+    blender_object.animation_data.action:
         fcurves = _get_fcurves(blender_object)
 
     return fcurves
